@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liên hệ với GreenLife</title>
+  <link rel="stylesheet" href="baitap.css">
+  <style>
+    /* Bổ sung form đơn giản chuẩn mô hình hộp */
+    form { background: white; padding: 30px; border-radius: 8px; max-width: 600px; margin: 20px auto; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; margin-bottom: 5px; font-weight: bold; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+    button { background: #1b5e20; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #2e7d32; }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Chuyển đến Nội dung chính</a>
+
+  <header class="main-header">
+    <div class="logo"><a href="index.html">GreenLife</a></div>
+    <nav aria-label="Menu điều hướng chính">
+      <ul class="nav-links">
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="gallery.html">Thư viện ảnh</a></li>
+        <li><a href="contact.html" aria-current="page">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" style="max-width: 1200px; margin: 30px auto; padding: 0 20px; text-align: center;">
+    <h1>Kết nối với cộng đồng yêu cây</h1>
+    <p>Nếu bạn có bất kỳ thắc mắc nào về bệnh lý của cây hoặc muốn đóng góp bài viết, hãy gửi thư cho ban quản trị.</p>
+    
+    <form action="#" method="post">
+      <div class="form-group">
+        <label id="name-label" for="name">Họ và tên:</label>
+        <input type="text" id="name" name="name" required aria-labelledby="name-label">
+      </div>
+      <div class="form-group">
+        <label id="email-label" for="email">Địa chỉ Email:</label>
+        <input type="email" id="email" name="email" required aria-labelledby="email-label">
+      </div>
+      <div class="form-group">
+        <label id="message-label" for="message">Lời nhắn của bạn:</label>
+        <textarea id="message" name="message" rows="5" required aria-labelledby="message-label"></textarea>
+      </div>
+      <button type="submit">Gửi thông điệp xanh</button>
+    </form>
+
+    <div style="margin-top: 20px;">
+      <img class="gallery-img" src="https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?w=500" alt="Bàn tay đang nâng niu mầm cây non nhỏ xanh tươi">
+    </div>
+  </main>
+
+  <footer class="main-footer">
+    <p>&copy; 2026 Bản quyền thuộc về GreenLife. Thiết kế vì cộng đồng.</p>
+  </footer>
+
+</body>
+</html>
